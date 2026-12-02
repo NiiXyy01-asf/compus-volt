@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+service SpeedTest {
+    rpc Ping (PingRequest) returns (PingReply) {}
+}
+
+message PingRequest {
+    string message = 1;
+}
+
+message PingReply {
+    string message = 1;
+}
